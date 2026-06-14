@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+h1{
+    text-align: center;
+}
+
+.formtable{
+    margin: auto;
+    padding: 15px;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+.formtable td{
+    padding: 8px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select{
+    width: 220px;
+    padding: 5px;
+}
+
+.gender{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button{
+    width: 100%;
+    background-color: lightgreen;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: green;
+    color: white;
+}
+
+#studentTable{
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+#studentTable th,
+#studentTable td{
+    border: 1px solid gray;
+    padding: 10px;
+}
